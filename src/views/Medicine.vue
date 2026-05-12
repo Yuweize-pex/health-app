@@ -132,6 +132,7 @@
 
 <script setup>
 import { ref } from 'vue'
+import { API_BASE } from '../api'
 import { ElMessage } from 'element-plus'
 import { UploadFilled, Microphone } from '@element-plus/icons-vue'
 

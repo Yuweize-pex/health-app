@@ -79,6 +79,7 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
+import { API_BASE } from '../api'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Microphone } from '@element-plus/icons-vue'
 

@@ -156,6 +156,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
+import { API_BASE } from '../api'
 import { ElMessage } from 'element-plus'
 
 // ==================== 完整 700+ 味中药列表（按功效分类，无省略） ====================
